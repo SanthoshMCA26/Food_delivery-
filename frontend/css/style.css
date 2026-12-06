@@ -1,0 +1,175 @@
+/* Global Theme Variables */
+:root {
+  --primary: #ff5722;
+  --primary-dark: #e64a19;
+  --bg-soft: #f8f9fa;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-soft);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Primary Theme Buttons & Text */
+.text-primary-custom {
+  color: var(--primary) !important;
+}
+
+.btn-primary-custom {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary-custom:hover,
+.btn-primary-custom:focus {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #ffffff;
+}
+
+/* Cashback Strip & Offer Cards */
+.cashback-strip {
+  background: linear-gradient(90deg, #1b1f3b 0%, #c62828 50%, #ff5722 100%);
+}
+
+.offer-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.14) !important;
+}
+
+.offer-orange {
+  background: linear-gradient(135deg, #ff5722 0%, #ff8a50 100%);
+}
+
+.offer-purple {
+  background: linear-gradient(135deg, #6a1b9a 0%, #ab47bc 100%);
+}
+
+.offer-teal {
+  background: linear-gradient(135deg, #00796b 0%, #26a69a 100%);
+}
+
+.offer-dark {
+  background: linear-gradient(135deg, #212529 0%, #495057 100%);
+}
+
+/* Video Showcase Cards */
+.video-card video {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* Hero Banner */
+.hero-banner {
+  background: linear-gradient(135deg, #ff5722 0%, #ff8a65 100%);
+}
+
+.hero-img {
+  max-height: 300px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.hero-carousel {
+  overflow: hidden;
+}
+
+.hero-carousel .carousel-item {
+  height: 300px;
+}
+
+.hero-carousel .hero-img {
+  height: 100%;
+}
+
+/* Restaurant & Menu Cards */
+.restaurant-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.restaurant-card-img {
+  height: 190px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.restaurant-banner-img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.menu-item-img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Indian-style Veg / Non-Veg Square Indicator */
+.diet-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1.5px solid;
+  flex-shrink: 0;
+}
+
+.diet-dot::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.diet-dot.veg {
+  border-color: #198754;
+}
+
+.diet-dot.veg::after {
+  background-color: #198754;
+}
+
+.diet-dot.non-veg {
+  border-color: #dc3545;
+}
+
+.diet-dot.non-veg::after {
+  background-color: #dc3545;
+}
+
+/* Auth Card */
+.auth-card {
+  max-width: 440px;
+}
+
+/* Admin Nav Pills */
+#adminTabs .nav-link {
+  color: #495057;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+}
+
+#adminTabs .nav-link.active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
