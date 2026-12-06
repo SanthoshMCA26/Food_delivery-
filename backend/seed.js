@@ -696,7 +696,7 @@ const seedDatabase = async () => {
 
     // Hash passwords for demo accounts
     const salt = await bcrypt.genSalt(10);
-    const adminPassword = await bcrypt.hash("admin123", salt);
+    const adminPassword = await bcrypt.hash("admin@8380", salt);
     const userPassword = await bcrypt.hash("user123", salt);
 
     await User.create([
