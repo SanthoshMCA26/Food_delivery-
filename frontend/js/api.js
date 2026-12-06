@@ -11,7 +11,9 @@ const isLocalSeparateServer =
     window.location.port !== "" &&
     window.location.port !== "5000");
 
-const API_BASE = isLocalSeparateServer ? "http://localhost:5000/api" : "/api";
+const API_BASE = (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")
+  ? "http://localhost:5000/api"
+  : "https://quickbite-api-9ub2.onrender.com/api";
 
 const DELIVERY_FEE = 40;
 const CART_STORAGE_KEY = "quickbite_cart";
